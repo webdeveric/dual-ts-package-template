@@ -4,6 +4,7 @@
   "version": "0.0.0",
   "keywords": [],
   "author": "Eric King <eric@webdeveric.com> (https://webdeveric.com/)",
+  "funding": "https://github.com/sponsors/webdeveric",
   "private": false,
   "publishConfig": {
     "access": "public"
